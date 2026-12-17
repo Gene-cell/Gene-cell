@@ -39,3 +39,9 @@ A university project in development focused on detecting suspicious traffic and 
 ---
 
 Thanks for visiting my profile!
+
+## Social Media
+
+- GitHub: https://github.com/Gene-cell
+- LinkedIn: https://www.linkedin.com/in/eugene-alex-934014202/
+- Instagram: https://www.instagram.com/_.msangi/
