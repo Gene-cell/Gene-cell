@@ -45,3 +45,8 @@ Thanks for visiting my profile!
 - GitHub: https://github.com/Gene-cell
 - LinkedIn: https://www.linkedin.com/in/eugene-alex-934014202/
 - Instagram: https://www.instagram.com/_.msangi/
+
+## Contact
+
+- Gmail: [eugenealex14@gmail.com](mailto:eugenealex14@gmail.com)
+- iCloud: [eugenemsangi@icloud.com](mailto:eugenemsangi@icloud.com)
