@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eugene Alex — Cybersecurity student at Parul University.">
+  <title>Eugene Alex | Cybersecurity</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1020; --panel:#121a2b; --text:#edf2f7; --muted:#a6b2c5; --accent:#60a5fa; --line:#263349; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    .wrap { width:min(920px, calc(100% - 36px)); margin:auto; }
+    header { padding:22px 0; border-bottom:1px solid var(--line); }
+    nav { display:flex; flex-wrap:wrap; gap:18px; }
+    nav a { color:var(--muted); font-size:.94rem; }
+    .hero { padding:88px 0 66px; }
+    .eyebrow { color:var(--accent); font-weight:650; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; }
+    h1 { font-size:clamp(2.5rem,7vw,4.5rem); line-height:1.08; margin:14px 0; letter-spacing:-.04em; }
+    h2 { font-size:1.55rem; margin:0 0 18px; }
+    p { color:var(--muted); margin:8px 0 14px; }
+    .lead { max-width:650px; font-size:1.12rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .btn { display:inline-block; padding:10px 16px; border:1px solid var(--line); border-radius:8px; color:var(--text); }
+    .btn.primary { background:var(--accent); color:#08111f; border-color:var(--accent); font-weight:650; }
+    section { padding:34px 0; border-top:1px solid var(--line); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px; }
+    .card h3 { margin:0 0 7px; font-size:1.05rem; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; }
+    .tag { padding:5px 10px; border:1px solid var(--line); border-radius:99px; color:var(--muted); font-size:.88rem; }
+    ul { color:var(--muted); padding-left:20px; }
+    li { margin:6px 0; }
+    footer { padding:28px 0 42px; color:var(--muted); font-size:.9rem; }
+    @media (max-width:560px) { .hero { padding:62px 0 48px; } nav { gap:12px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div class="eyebrow">Cybersecurity Student</div>
+      <h1>Hi, I'm Eugene Alex.</h1>
+      <p class="lead">I’m a B.Tech Computer Science student specializing in Cyber Security at Parul University. I’m building my knowledge in application security, networking, cloud security and ethical hacking.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View my work</a>
+        <a class="btn" href="https://www.linkedin.com/in/eugene-alex-934014202/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Gene-cell" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I’m currently pursuing a B.Tech in Computer Science and Engineering (Cyber Security) at Parul University (2024–2028). I enjoy learning how systems work, understanding security weaknesses and building practical security projects.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills &amp; tools</h2>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Linux</span><span class="tag">Networking</span><span class="tag">Nmap</span><span class="tag">Wireshark</span><span class="tag">YARA</span><span class="tag">Shodan</span><span class="tag">Maltego</span><span class="tag">AWS</span><span class="tag">Red Hat</span>
+      </div>
+      <p>These are technologies and tools I have studied or explored as part of my learning.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Adaptive Rate Limiting &amp; Threat Detection</h3>
+          <p>A rule-based web application security system combining adaptive rate limiting, multi-source threat detection and IDS integration.</p>
+          <p><strong>Status:</strong> In development</p>
+        </article>
+        <article class="card">
+          <h3>RPC Game</h3>
+          <p>A JavaScript rock-paper-scissors game project.</p>
+          <p><a href="https://github.com/Gene-cell?tab=repositories">View GitHub repositories</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications &amp; learning</h2>
+      <p>Credentials listed on my LinkedIn profile:</p>
+      <ul>
+        <li>AWS Academy Cloud Foundations</li>
+        <li>Cisco Certified Support Technician – Networking</li>
+        <li>Palo Alto Networks – Security Operations Fundamentals</li>
+        <li>Palo Alto Networks – Network Security Fundamentals</li>
+        <li>Palo Alto Networks – Cybersecurity Foundations</li>
+        <li>Red Hat System Administration I (RH124)</li>
+        <li>CodeRed – SQL Injection Attacks</li>
+        <li>LearnTube.ai – Python Assessment</li>
+        <li>Certiport – JavaScript</li>
+        <li>LaunchED Global – Cyber Security Internship</li>
+      </ul>
+      <p><a href="https://www.linkedin.com/in/eugene-alex-934014202/" target="_blank" rel="noopener">See my LinkedIn profile</a></p>
+    </section>
+
+    <section id="contact">
+      <h2>Connect with me</h2>
+      <div class="grid">
+        <div class="card"><h3>Social</h3>
+          <p><a href="https://github.com/Gene-cell" target="_blank" rel="noopener">GitHub</a></p>
+          <p><a href="https://www.linkedin.com/in/eugene-alex-934014202/" target="_blank" rel="noopener">LinkedIn</a></p>
+          <p><a href="https://www.instagram.com/_.msangi/" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+        <div class="card"><h3>Email</h3>
+          <p><a href="mailto:eugenealex14@gmail.com">eugenealex14@gmail.com</a></p>
+          <p><a href="mailto:eugenemsangi@icloud.com">eugenemsangi@icloud.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 Eugene Alex · Built with HTML and CSS.</div></footer>
+</body>
+</html>
